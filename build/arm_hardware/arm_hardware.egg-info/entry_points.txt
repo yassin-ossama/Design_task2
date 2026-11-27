@@ -1,0 +1,2 @@
+[console_scripts]
+hardware_bridge = arm_hardware.hardware_bridge:main
